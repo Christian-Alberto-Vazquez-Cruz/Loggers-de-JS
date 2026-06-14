@@ -1,0 +1,2 @@
+::1 resource=6 user=7 GET /publications/6 200 0.767 ms
+::1 resource=6 user=7 PATCH /publications/6 200 4.567 ms

@@ -1,0 +1,7 @@
+{"level":30,"time":1777031036544,"pid":32660,"hostname":"Magik","msg":"Servidor corriendo"}
+{"level":30,"time":1777031046792,"pid":32660,"hostname":"Magik","method":"GET","path":"/publications","msg":"GET /publications recibido"}
+{"level":40,"time":1777031058909,"pid":32660,"hostname":"Magik","method":"PATCH","path":"/publications/6","publicationId":"6","userId":"7","msg":"Intento de modificacion sin permiso"}
+{"level":30,"time":1777031062192,"pid":32660,"hostname":"Magik","method":"PATCH","path":"/publications/6","publicationId":"6","userId":"1","msg":"Publicacion actualizada"}
+{"level":20,"time":1777031138536,"pid":32660,"hostname":"Magik","method":"DELETE","path":"/publications/6","params":{"id":"6"},"headers":{"user-agent":"PostmanRuntime/7.53.0","accept":"*/*","postman-token":"eea41d56-f6f7-4fea-9647-55ad3e5b9a09","host":"localhost:3002","accept-encoding":"gzip, deflate, br","connection":"keep-alive"},"msg":"Parametros recibidos"}
+{"level":30,"time":1777031138536,"pid":32660,"hostname":"Magik","method":"DELETE","path":"/publications/6","publicationId":"6","msg":"Publicacion eliminada"}
+{"level":50,"time":1777031154291,"pid":32660,"hostname":"Magik","method":"PUT","path":"/publications","msg":"Ha ocurrido un error en BD"}

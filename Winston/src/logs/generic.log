@@ -1,0 +1,4 @@
+{"level":"info","message":"Servidor corriendo","timestamp":"2026-04-24T11:01:01.496Z"}
+{"level":"http","message":"GET /publications recibido","method":"GET","path":"/publications","timestamp":"2026-04-24T11:01:04.654Z"}
+{"level":"warn","message":"Intento de modificación sin permiso","method":"PATCH","path":"/publications/6","publicationId":"6","timestamp":"2026-04-24T11:01:29.738Z","userId":"7"}
+{"level":"info","message":"Publicación actualizada","method":"PATCH","path":"/publications/6","publicationId":"6","timestamp":"2026-04-24T11:01:33.781Z","userId":"1"}
